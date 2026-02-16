@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Add this to your Tailwind config or global styles if needed */
+@layer utilities {
+    .dot {
+      transition: transform 0.3s ease-in-out;
+    }
+  
+    input:checked + .block .dot {
+      transform: translateX(100%);
+    }
+  }
+  
